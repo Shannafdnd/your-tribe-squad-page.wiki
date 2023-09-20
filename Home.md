@@ -1,4 +1,4 @@
-
+Dit is onze squad page.
 <img width="1440" alt="Schermafbeelding 2023-09-20 om 10 36 49" src="https://github.com/Shannafdnd/your-tribe-squad-page/assets/144009693/d57c5724-1063-4826-a728-4b57602e9df3">
 
 
